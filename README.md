@@ -9,6 +9,8 @@ Next.js 14 App Router, TypeScript, Tailwind CSS (class dark mode), Lucide icons,
 ## Local setup
 
 ```bash
+git clone https://github.com/festverse/fest-wallpapers.git
+cd fest-wallpapers
 npm install
 cp .env.example .env.local
 npm run dev
